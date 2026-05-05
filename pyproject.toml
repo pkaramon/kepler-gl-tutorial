@@ -1,0 +1,12 @@
+[project]
+name = "kepler-gl-tutorial"
+version = "0.1.0"
+description = "Kepler.gl Jupyter tutorial notebooks (pandas + keplergl)"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyterlab>=4.5.7",
+    "keplergl>=0.3.7",
+    "pandas>=3.0.2",
+    # keplergl imports pkg_resources; setuptools 82+ dropped that module
+    "setuptools>=80,<82",
+]

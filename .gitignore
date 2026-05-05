@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded / generated tutorial artifacts (reproducible via notebooks)
+# data/
+# !data/covid19_owid_countries_weekly.csv
+kepler_covid_config.json
+nyc_taxi_markers.csv
+
+# OS / IDE
+.DS_Store
+.idea/
